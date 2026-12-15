@@ -1,4 +1,4 @@
-.PHONY: format sort lint
+.PHONY: format sort lint quality
 
 # Variables
 ISORT_OPTIONS = --profile black
@@ -26,6 +26,10 @@ sort:
 # Lint code with ruff
 lint:
 	hatch run lint
+
+# Deterministic complexity/size report for fork-owned code -> reports/quality/
+quality:
+	bash scripts/quality.sh
 
 docs:
 	cd docs && mintlify dev
