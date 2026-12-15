@@ -1,0 +1,169 @@
+{
+ "functions": {
+  "mcp/src/mem0_mcp/client.py::search_memory": {
+   "ccn": 2,
+   "nloc": 10,
+   "params": 6
+  },
+  "mcp/src/mem0_mcp/server.py::search_memory": {
+   "ccn": 5,
+   "nloc": 15,
+   "params": 6
+  },
+  "server/alembic/versions/007_add_orgs_and_projects.py::upgrade": {
+   "ccn": 4,
+   "nloc": 71,
+   "params": 0
+  },
+  "server/auth.py::require_project_auth": {
+   "ccn": 16,
+   "nloc": 49,
+   "params": 2
+  },
+  "server/auth.py::verify_oidc_access_token": {
+   "ccn": 15,
+   "nloc": 30,
+   "params": 1
+  },
+  "server/dashboard/src/app/(auth)/login/login-form.tsx::LoginForm": {
+   "ccn": 9,
+   "nloc": 122,
+   "params": 0
+  },
+  "server/dashboard/src/app/(auth)/register/page.tsx::RegisterPage": {
+   "ccn": 9,
+   "nloc": 99,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/api-keys/page.tsx::ApiKeysPage": {
+   "ccn": 8,
+   "nloc": 126,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/components/main-nav.tsx::MainNav": {
+   "ccn": 6,
+   "nloc": 98,
+   "params": 1
+  },
+  "server/dashboard/src/app/(root)/dashboard/components/nav-wrapper.tsx::NavWrapper": {
+   "ccn": 12,
+   "nloc": 100,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/components/project-switcher.tsx::ProjectSwitcher": {
+   "ccn": 7,
+   "nloc": 71,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/configuration/page.tsx::ConfigurationPage": {
+   "ccn": 6,
+   "nloc": 92,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/entities/page.tsx::EntitiesPage": {
+   "ccn": 5,
+   "nloc": 69,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/memories/page.tsx::MemoriesPage": {
+   "ccn": 12,
+   "nloc": 145,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/projects/page.tsx::ProjectsPage": {
+   "ccn": 23,
+   "nloc": 212,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/requests/page.tsx::RequestsPage": {
+   "ccn": 13,
+   "nloc": 141,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/settings/page.tsx::SettingsPage": {
+   "ccn": 11,
+   "nloc": 98,
+   "params": 0
+  },
+  "server/dashboard/src/app/(root)/dashboard/users/page.tsx::UsersPage": {
+   "ccn": 5,
+   "nloc": 64,
+   "params": 0
+  },
+  "server/dashboard/src/app/setup/page.tsx::SetupPage": {
+   "ccn": 35,
+   "nloc": 267,
+   "params": 0
+  },
+  "server/dashboard/src/app/setup/page.tsx::handleStep2": {
+   "ccn": 12,
+   "nloc": 43,
+   "params": 1
+  },
+  "server/dashboard/src/components/shared/data-table.tsx::(anonymous)#3": {
+   "ccn": 13,
+   "nloc": 67,
+   "params": 2
+  },
+  "server/dashboard/src/components/shared/event-badge.tsx::EventBadge": {
+   "ccn": 12,
+   "nloc": 35,
+   "params": 1
+  },
+  "server/dashboard/src/components/ui/categories-display.tsx::CategoriesDisplay": {
+   "ccn": 10,
+   "nloc": 62,
+   "params": 1
+  },
+  "server/dashboard/src/lib/error-message.ts::getErrorMessage": {
+   "ccn": 12,
+   "nloc": 18,
+   "params": 2
+  },
+  "server/dashboard/src/middleware.ts::middleware": {
+   "ccn": 24,
+   "nloc": 47,
+   "params": 1
+  },
+  "server/errors.py::_classify_one": {
+   "ccn": 16,
+   "nloc": 23,
+   "params": 1
+  },
+  "server/main.py::_persist_request_log": {
+   "ccn": 3,
+   "nloc": 21,
+   "params": 6
+  },
+  "server/main.py::get_all_memories": {
+   "ccn": 9,
+   "nloc": 27,
+   "params": 7
+  },
+  "server/main.py::search_memories": {
+   "ccn": 13,
+   "nloc": 32,
+   "params": 2
+  },
+  "server/routers/auth.py::register": {
+   "ccn": 8,
+   "nloc": 63,
+   "params": 3
+  },
+  "server/routers/entities.py::list_entities": {
+   "ccn": 12,
+   "nloc": 21,
+   "params": 1
+  },
+  "server/routers/users.py::delete_user": {
+   "ccn": 12,
+   "nloc": 67,
+   "params": 3
+  }
+ },
+ "thresholds": {
+  "ccn": 10,
+  "nloc": 60,
+  "params": 5
+ }
+}

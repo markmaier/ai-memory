@@ -1,4 +1,4 @@
-.PHONY: format sort lint quality
+.PHONY: format sort lint quality quality-check quality-baseline
 
 # Variables
 ISORT_OPTIONS = --profile black
@@ -30,6 +30,14 @@ lint:
 # Deterministic complexity/size report for fork-owned code -> reports/quality/
 quality:
 	bash scripts/quality.sh
+
+# Fail if a function became a new/worse complexity hotspot vs quality/baseline.json
+quality-check: quality
+	python3 -I scripts/quality_gate.py check
+
+# Refresh the baseline (commit the result deliberately)
+quality-baseline: quality
+	python3 -I scripts/quality_gate.py update
 
 docs:
 	cd docs && mintlify dev
