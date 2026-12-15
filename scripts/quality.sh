@@ -10,7 +10,7 @@ mkdir -p "$OUT"
 
 # -l: languages; -x: exclusions; --csv: machine-readable. LC_ALL pins sort order.
 export LC_ALL=C
-uvx --quiet "lizard==${LIZARD_VERSION}" --csv -l python -l typescript \
+uvx --quiet "lizard==${LIZARD_VERSION}" --csv -l python -l typescript -l tsx \
   -x "*/node_modules/*" -x "*/.next/*" -x "*/.venv/*" -x "*/__pycache__/*" \
   -x "*.d.ts" -x "*/.omc/*" -x "*/.omo/*" \
   server mcp/src > "$OUT/raw.csv"
